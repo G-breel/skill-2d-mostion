@@ -1,0 +1,9 @@
+node_modules/
+out/
+.tmp/
+.env
+*.mp4
+*.mov
+*.wav
+*.npz
+!stories/**/voice/
